@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is CloudSync?",
+    "answer": "CloudSync is a cloud-based file synchronization and collaboration platform that lets teams store, share, and work on files in real time. It supports automatic syncing across all your devices with end-to-end encryption."
+  },
+  {
+    "question": "What are the pricing plans for CloudSync?",
+    "answer": "CloudSync offers three plans: Free (5 GB storage, up to 3 users), Pro ($12/user/month with 100 GB storage, priority support, and advanced sharing), and Enterprise ($29/user/month with unlimited storage, SSO, audit logs, and a dedicated account manager). Annual billing saves 20%."
+  },
+  {
+    "question": "How do I reset my password?",
+    "answer": "To reset your password, go to the login page and click 'Forgot Password'. Enter your registered email address and you'll receive a password reset link within a few minutes. The link expires after 24 hours. If you don't receive the email, check your spam folder or contact support."
+  },
+  {
+    "question": "How do I cancel my subscription?",
+    "answer": "You can cancel your subscription at any time from Settings > Billing > Cancel Plan. Your account will remain active until the end of your current billing period. After cancellation, your data is retained for 30 days before being permanently deleted. You can reactivate within that window to restore everything."
+  },
+  {
+    "question": "Does CloudSync support file versioning?",
+    "answer": "Yes, CloudSync keeps version history for all files. Free plans retain versions for 7 days, Pro plans for 30 days, and Enterprise plans for unlimited duration. You can restore any previous version from the file's context menu by clicking 'Version History'."
+  },
+  {
+    "question": "What file types does CloudSync support?",
+    "answer": "CloudSync supports all file types. You can upload documents, images, videos, code files, archives, and more. The built-in preview supports PDFs, images, text files, and Microsoft Office formats. The maximum single file size is 5 GB on Pro and 20 GB on Enterprise."
+  },
+  {
+    "question": "How do I share files or folders with external users?",
+    "answer": "Right-click any file or folder and select 'Share'. You can invite people by email, generate a shareable link, or create a password-protected link with an expiration date. External users don't need a CloudSync account to view shared files."
+  },
+  {
+    "question": "Is my data encrypted?",
+    "answer": "Yes, CloudSync uses AES-256 encryption for data at rest and TLS 1.3 for data in transit. Enterprise plans also support customer-managed encryption keys (CMEK). All data is stored in SOC 2 Type II certified data centers."
+  },
+  {
+    "question": "How do I contact customer support?",
+    "answer": "Free users can access our help center and community forums. Pro users get email support with a 24-hour response time. Enterprise users get priority email and phone support with a 4-hour response time, plus a dedicated account manager. Visit support.cloudsync.example.com to submit a ticket."
+  },
+  {
+    "question": "Can I integrate CloudSync with other tools?",
+    "answer": "Yes, CloudSync integrates with Slack, Microsoft Teams, Google Workspace, Jira, Trello, Zapier, and more. Pro and Enterprise plans include API access for custom integrations. Visit our integrations marketplace at cloudsync.example.com/integrations for the full list."
+  },
+  {
+    "question": "What happens if I exceed my storage limit?",
+    "answer": "When you reach 90% of your storage limit, you'll receive an email notification. At 100%, you can still access and download existing files but cannot upload new ones. You can free up space by deleting files or emptying your trash, or upgrade to a higher plan for more storage."
+  },
+  {
+    "question": "Does CloudSync have a desktop and mobile app?",
+    "answer": "Yes, CloudSync offers native apps for Windows, macOS, Linux, iOS, and Android. The desktop app enables automatic background syncing of selected folders. The mobile app supports offline access to favorited files and automatic camera roll backup."
+  },
+  {
+    "question": "How do I set up two-factor authentication (2FA)?",
+    "answer": "Go to Settings > Security > Two-Factor Authentication and click 'Enable'. You can use an authenticator app (recommended) or SMS verification. Backup codes are provided during setup — store them safely in case you lose access to your 2FA device."
+  },
+  {
+    "question": "Can I recover deleted files?",
+    "answer": "Deleted files are moved to the Trash and can be restored from there. Trash is retained for 30 days on Free and Pro plans, and 90 days on Enterprise plans. After that period, files are permanently deleted. If you need to recover permanently deleted files, contact support within 7 days."
+  },
+  {
+    "question": "How do I upgrade or downgrade my plan?",
+    "answer": "Go to Settings > Billing > Change Plan. When upgrading, the new features are available immediately and you'll be charged a prorated amount. When downgrading, the change takes effect at the start of your next billing cycle. If your current usage exceeds the lower plan's limits, you'll need to reduce usage first."
+  }
+]
